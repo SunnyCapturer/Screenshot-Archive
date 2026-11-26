@@ -142,3 +142,15 @@ footer:has(.site-contacts) { display: flex; flex-wrap: wrap; align-items: center
 .fold-hint::before { content: "＋"; }
 .card-fold[open] .fold-hint::before { content: "－"; }
 .card-body { display: flex; flex-direction: column; gap: .4rem; margin-top: .55rem; }
+
+.card.opensource-card { grid-column: 1 / -1; }
+.card.opensource-card article { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: .35rem 1.5rem; }
+.opensource-card .card-meta { grid-column: 1 / -1; }
+.opensource-card h3 { margin: 0; }
+.opensource-card .description { margin: 0; }
+.opensource-card .links { margin: 0; grid-column: 2; grid-row: 2 / span 2; align-self: center; }
+.opensource-card .links a { font-weight: 650; }
+@media (max-width: 760px) {
+  .opensource-card article { grid-template-columns: 1fr; }
+  .opensource-card .links { grid-column: 1; grid-row: auto; }
+}

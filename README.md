@@ -14,10 +14,11 @@
 - **Shotera** — the v7.0 generation
 - **SunnyCapturer** — 5.x: OCR, translation, recording and GIF
 - **Sunny** — the 2.x generation with OCR and translation
+- **Open-source works** — technical sharing and open projects from the SunnyCapturer organization
 - **FLIPPED** — the annotation and pinning generation
 - **ShotX** — the first minimal experiment
 
-Each entry links to its project page, GitHub, releases and platform details. Download counts are read from the GitHub API in the browser.
+Each entry links to its project page, GitHub, releases and platform details. Download counts are read from the GitHub API in the browser. The open-source card links to the SunnyCapturer organization on GitHub.
 
 ## Structure
 

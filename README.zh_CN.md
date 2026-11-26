@@ -14,10 +14,11 @@
 - **Shotera** — v7.0 阶段
 - **SunnyCapturer** — 5.x：OCR、翻译、录屏与 GIF
 - **Sunny** — 支持 OCR 与翻译的 2.x 一代
+- **开源作品** — 技术公开分享与 SunnyCapturer 组织下的开源项目
 - **FLIPPED** — 标注与贴图的一代
 - **ShotX** — 最早的极简实验
 
-每个条目都链接到项目页、GitHub、历史发布与平台信息；下载量在浏览器中通过 GitHub API 读取。
+每个条目都链接到项目页、GitHub、历史发布与平台信息；下载量在浏览器中通过 GitHub API 读取；开源作品卡片指向 SunnyCapturer 组织的 GitHub 主页。
 
 ## 目录结构
 
