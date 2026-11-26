@@ -13,9 +13,9 @@
 - **SnipArc** — the active Windows screenshot and annotation tool
 - **Shotera** — the v7.0 generation
 - **SunnyCapturer** — 5.x: OCR, translation, recording and GIF
-- **ShotX** — the first minimal experiment
-- **FLIPPED** — the annotation and pinning generation
 - **Sunny** — the 2.x generation with OCR and translation
+- **FLIPPED** — the annotation and pinning generation
+- **ShotX** — the first minimal experiment
 
 Each entry links to its project page, source, releases and platform details. Download counts are read from the GitHub API in the browser.
 
@@ -23,7 +23,7 @@ Each entry links to its project page, source, releases and platform details. Dow
 
 | Path | Purpose |
 | --- | --- |
-| `index.html` | Chinese homepage (warm default style) |
+| `index.html` | Chinese homepage (editorial default style) |
 | `en/` | English homepage |
 | `<project>/` | Per-project archive pages |
 | `preview-*.html` | Alternate visual styles for comparison |

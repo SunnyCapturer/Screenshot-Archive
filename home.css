@@ -131,3 +131,14 @@ footer:has(.site-contacts) { display: flex; flex-wrap: wrap; align-items: center
 .card-logos { margin-top: .6rem; }
 .card-logos li { display: grid; place-items: center; width: 1.9rem; height: 1.9rem; background: #fff; border: 1px solid var(--line); border-radius: .45rem; }
 .card-logos img { width: 1.1rem; height: 1.1rem; }
+
+.card-fold { margin-top: .15rem; }
+.card-fold > summary { display: flex; align-items: center; justify-content: space-between; gap: .75rem; cursor: pointer; list-style: none; }
+.card-fold > summary::-webkit-details-marker { display: none; }
+.card-fold > summary::marker { content: ""; }
+.card-fold > summary h3 { margin: 0; }
+.card-fold > summary:hover .fold-hint { border-color: var(--accent); color: var(--accent); }
+.fold-hint { flex: none; display: grid; place-items: center; width: 1.55rem; height: 1.55rem; border: 1px solid var(--line); border-radius: 50%; color: var(--muted); font-size: .9rem; line-height: 1; }
+.fold-hint::before { content: "＋"; }
+.card-fold[open] .fold-hint::before { content: "－"; }
+.card-body { display: flex; flex-direction: column; gap: .4rem; margin-top: .55rem; }
