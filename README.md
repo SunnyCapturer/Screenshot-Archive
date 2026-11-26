@@ -17,7 +17,7 @@
 - **FLIPPED** — the annotation and pinning generation
 - **ShotX** — the first minimal experiment
 
-Each entry links to its project page, source, releases and platform details. Download counts are read from the GitHub API in the browser.
+Each entry links to its project page, GitHub, releases and platform details. Download counts are read from the GitHub API in the browser.
 
 ## Structure
 
