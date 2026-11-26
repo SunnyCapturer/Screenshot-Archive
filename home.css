@@ -157,3 +157,5 @@ footer:has(.site-contacts) { display: flex; flex-wrap: wrap; align-items: center
 
 .card-platforms { margin-top: .45rem; }
 .card-platforms .brand-group:first-child { margin-top: .15rem; }
+
+.sunnycapturer .card-platforms { grid-column: 1 / -1; margin-top: 1.1rem; padding-top: .9rem; border-top: 1px solid var(--line); }
