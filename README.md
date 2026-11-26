@@ -1,17 +1,57 @@
-# 截图工具告别页 / Screenshot Farewell
+# Screenshot-Archive
 
-打开 [简体中文首页](index.html) 或 [English home](en/index.html)。各告别信及项目图片可随站点目录预览。项目官网和下载链接需要联网。
+<p align="right"><a href="README.md">English</a> · <a href="README.zh_CN.md">简体中文</a></p>
 
-Open the Chinese or English homepage above. The farewell letters and page images are included in this folder. Project websites and downloads require an internet connection.
+<p><img alt="GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-deployed-222?logo=githubpages&logoColor=white"> <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white"> <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white"> <img alt="bilingual" src="https://img.shields.io/badge/language-中文%20%7C%20English-6f42c1"></p>
 
-| 项目 / Project | 官网 / Website | 源码 / Source |
-| --- | --- | --- |
-| ShotX | [shotx.xmuli.tech](https://shotx.xmuli.tech/) | [SunnyCapturer/ShotX](https://github.com/SunnyCapturer/ShotX) |
-| FLIPPED | [flipped.xmuli.tech](https://flipped.xmuli.tech/) | [SunnyCapturer/FLIPPED](https://github.com/SunnyCapturer/FLIPPED) |
-| Sunny | [sunny.xmuli.tech](https://sunny.xmuli.tech/) | [XMuli/Sunny](https://github.com/XMuli/Sunny) |
-| SunnyCapturer | [sunnycapturer.xmuli.tech](https://sunnycapturer.xmuli.tech/) | [XMuli/SunnyCapturer](https://github.com/XMuli/SunnyCapturer) |
+> **Live archive.** Six generations of screenshot tools, from ShotX to SnipArc.
 
-[SnipArc 下载](https://sniparc.mosuzo.com/zh-cn/download) · [SnipArc downloads](https://sniparc.mosuzo.com/download)
+![Screenshot archive](assets/readme-archive.png)
 
-© [XMuli](https://github.com/XMuli) · 版权所有 / All rights reserved.
+## What's inside
 
+- **SnipArc** — the active Windows screenshot and annotation tool
+- **Shotera** — the v7.0 generation
+- **SunnyCapturer** — 5.x: OCR, translation, recording and GIF
+- **ShotX** — the first minimal experiment
+- **FLIPPED** — the annotation and pinning generation
+- **Sunny** — the 2.x generation with OCR and translation
+
+Each entry links to its project page, source, releases and platform details. Download counts are read from the GitHub API in the browser.
+
+## Structure
+
+| Path | Purpose |
+| --- | --- |
+| `index.html` | Chinese homepage (warm default style) |
+| `en/` | English homepage |
+| `<project>/` | Per-project archive pages |
+| `preview-*.html` | Alternate visual styles for comparison |
+| `home.css`, `styles.css` | Shared styles |
+| `release-stats.js` | GitHub download and release counts |
+| `assets/` | Logos, screenshots and brand icons |
+
+## Local preview
+
+```bash
+python -m http.server 8000
+# open http://localhost:8000/
+```
+
+## Deployment
+
+Static files served by GitHub Pages from the `main` branch root, with the custom domain in `CNAME`.
+
+## Links
+
+| | |
+| --- | --- |
+| **Live site** | https://screenshot-archive.xmuli.tech/ |
+| **SnipArc** | https://sniparc.mosuzo.com/ |
+| **GitHub** | https://github.com/SunnyCapturer/Screenshot-Archive |
+
+## Contact
+
+- **Mosuzo Studio** — https://mosuzo.com/
+- **GitHub** — https://github.com/XMuli
+- **QQ group** — 418103279 · https://qm.qq.com/q/ff0xkauRdm

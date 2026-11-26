@@ -127,3 +127,7 @@ footer:has(.site-contacts) { display: flex; flex-wrap: wrap; align-items: center
 .homepage-preview img { display: block; width: 100%; height: auto; aspect-ratio: 7 / 4; object-fit: cover; border: 1px solid var(--line); border-radius: .55rem; }
 .homepage-preview figcaption { display: flex; align-items: center; gap: .35rem; margin-top: .4rem; color: var(--muted); font-size: .77rem; }
 .homepage-preview svg { width: 1rem; height: 1rem; flex: none; color: var(--accent); }
+
+.card-logos { margin-top: .6rem; }
+.card-logos li { display: grid; place-items: center; width: 1.9rem; height: 1.9rem; background: #fff; border: 1px solid var(--line); border-radius: .45rem; }
+.card-logos img { width: 1.1rem; height: 1.1rem; }
