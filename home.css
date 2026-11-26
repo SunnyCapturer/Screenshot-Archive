@@ -154,3 +154,6 @@ footer:has(.site-contacts) { display: flex; flex-wrap: wrap; align-items: center
   .opensource-card article { grid-template-columns: 1fr; }
   .opensource-card .links { grid-column: 1; grid-row: auto; }
 }
+
+.card-platforms { margin-top: .45rem; }
+.card-platforms .brand-group:first-child { margin-top: .15rem; }
